@@ -1,0 +1,2 @@
+4a9a89058512cc6dccabbfa934c5517acf23898ec720915736f14285b4138bb7  MixCore-2.5-full.zip
+3a477705a2dfcf7c8aff6f7ff6bcfbaff4de7ea3c3d81973d4fe593bd0c80fd6  MixCore-2.5-light.zip
