@@ -1,0 +1,40 @@
+title = ARES Kontrol Sistemleri -->Ver : 1.00 
+development = on
+default = curdir()
+path = curdir()
+codepage = 1252
+windowstate = 2
+echo = off
+talk = off
+sysmenu = off
+status bar = off
+console = off
+date = dmy
+century = on
+seconds = off
+hours = 24
+exact = on
+ansi = on
+safety = off
+help = on
+help = help\prohelp.hlp
+
+; for data sharing
+exclusive = off
+reprocess = 1 seconds
+deleted = on
+status = off
+multilocks = on
+refresh = 5,5
+
+; for network optimization
+; tmpfiles = c:\work
+tmpfiles = .\temp
+editwork = .\temp
+sortwork = .\temp
+progwork = .\temp
+dohistory = off
+escape = off
+optimize = on
+view = off
+status = off

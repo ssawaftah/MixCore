@@ -1,0 +1,58 @@
+App Name	xxxxxxxx.xxx	
+App Version	2002-02-27 17:33:32	
+Frame Bitmap		
+Frame Caption	ProBeton Setup	
+Dialog Caption Base	ProBeton	
+Usage String	Usage:  Setup	
+About Box String	PROKSÝS OTOMASYON LTD. ÞTÝ.\n\nThis installation was created using the Visual FoxPro Setup Wizard.	
+Check Modules	"Fox_4000001,Microsoft Visual FoxPro, graph, MS Graph, ed, MS Draw, msinfo, MS Info, MSOfficeWClass, Microsoft Office Manager, MOM Class, Office Shortcut Bar"	
+Source Directory	C:\ENTES\DISK144\DISK1\	
+MSAPPS Mode	local	
+MSAPPS Connect	server	
+Inf File Name	SETUP.INF	
+Help File Name	ACMSETUP.HLP	
+Setup Status	"EiÒJæçiÐVNÐ©?¦Zóë™QðþíSÊ&9V²ì0™›ƒzÛ?!—A¦oâ îˆG£Âã#©Ðe¬¶æ‘šÛŒ&/²Âå3õ®ÖjyøžîÝówh=kŸô”ò""¤Ãí}ä…Ú–yÍa¼·¥^¶–øIÎ¤Oš1„RÞ3º%¹‹²VæˆÝG×c4ª&™ãóHÆ|&¦­m*÷Tptš'ösÏÆ¬Œí>Î„Ï,p­@”"	
+Maximum Object ID	39	
+Admin Mode Root Object ID		
+Floppy Mode Root Object ID	2 : 1	
+Network Mode Root Object ID		
+Maintenance Mode Root Object ID	3 : 1	
+Network Maintenance Mode Root Object ID		
+Batch Mode Root Object ID	2 : 1	
+Suppress Serial Number Dialog		
+Install Date	2002.02.27.18.22.20	
+Setup Version	1.20.0.1915	
+Check Modules2		
+
+
+ObjID	Checkbox State	Title	Description	Object Type	Object Data	Bitmap Id	Vital Attribute	Shared Attribute	Configurable Directory	Destination Directory	Check Directory	Installed By	Install Data	Install Directory
+1			Search for previous versions.	AppSearch	"""C:\PROBETON\"", """", """", 12, ""yes"", ""yes"","					C:\PROBETON\		us		C:\PROBETON\
+2		Floppy Installation		AppMainDlg	5				yes	C:\PROBETON\		us		C:\PROBETON\
+3		Maintenance Installation		CustomDlg	7					C:\PROBETON\				
+5	yes		Install all files for ProBeton	Group	7	"wizset32.dll, 111"						us		C:\PROBETON\
+7	yes	ProBeton	ProBeton will be installed.	Group	8 9 10 11 31							us		C:\PROBETON\
+8			*** ProBeton Files	CopyFile	"""Application"", ""63178194"""		vital					us		C:\PROBETON\
+9			*** ProBeton Files	CopySection	Application		vital					us		C:\PROBETON\
+10			System Files	Group	13 14							nyi		
+11				Group	18							us		C:\PROBETON\
+13				InstallSysFile	"""System"",""Msvcrt20Dll"""							nyi		
+14				InstallSysFile	"""System"",""Msvcrt40NT"""							nyi		
+18				Group	19 20 21 22 28 38							us		C:\PROBETON\
+19				InstallShared	"FoxPro Runtime,Vfp500Dll,vfp500,,8"					%M		us		C:\WINDOWS\SYSTEM\
+20				InstallShared	"FoxPro Runtime,Vfp5enuDll,vfp5enu,,8"					%M		us		C:\WINDOWS\SYSTEM\
+21				AddRegData	"""CLASSES"", ""VisualFoxProRuntime.5\shell\open\command"", """", ""%s\VFP500.DLL %%1"""					%19		us		C:\WINDOWS\SYSTEM\
+22				AddRegData	"""CLASSES"", ""VisualFoxProRuntime.5"", """", ""Microsoft Visual FoxPro 5.0 Runtime"""							us		C:\PROBETON\
+24				CustomAction	"""wizset32.dll"", ""Detect95"", ""Win95"""							nyi		
+25				Depend	24 ? 26 : 27									
+26				InstallSysFile	"""System"", ""Ctl3dsDll"""		vital	shared						
+27				InstallSysFile	"""System"", ""Ctl3dntDll"""		vital	shared						
+28				InstallShared	"System,Vfpole50Dll,VfpOle50"					%M		us		C:\WINDOWS\SYSTEM\
+30				DetectOlderFile	"OLEAUT32.DLL, 2.20.4028.1"					%M		nyi		
+31				Depend	30 ? 32 : 33							nyi		
+32				Depend	24 ? 33  34 35 : 33 34 36 35 37							nyi		
+33				InstallSysFile	"""System"", ""Olepro32Dll"""							nyi		
+34		OLEPRO32.DLL		SelfReg	"""System"", Olepro32Dll"					%M		nyi		
+35				InstallSysFile	"""System"", ""Oleaut32Dll"""							nyi		
+36		Setup Message	Installation of this product requires system administrator privileges.	CustomAction	"wizset32.dll, DetectAdminPrivileges"							nyi		
+37		Visual FoxPro Setup - Restart Windows	"You need to restart Windows NT to complete the installation.  After restarting Windows NT, Setup will be complete."	CustomAction	"wizset32.dll, DoMessageBox, 24"							nyi		
+38				InstallShared	"FoxPro Runtime,FoxproInt,foxproint,,8"					%M		us		C:\WINDOWS\SYSTEM\
